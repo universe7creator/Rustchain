@@ -6,7 +6,7 @@ CPU Architecture Detection & Antiquity Multiplier System
 Comprehensive CPU generation detection for RustChain RIP-200 antiquity rewards.
 Older hardware = higher multipliers to incentivize preservation of vintage systems.
 
-Based on extensive research of Intel and AMD CPU microarchitecture timeline (2000-2025).
+Based on extensive research of Intel and AMD CPU microarchitecture timeline (2000-2026).
 
 Sources:
 - Intel CPU Timeline: https://en.wikipedia.org/wiki/List_of_Intel_CPU_microarchitectures
@@ -20,7 +20,7 @@ from typing import Tuple, Optional, Dict
 from dataclasses import dataclass
 from datetime import datetime
 
-CURRENT_YEAR = 2025
+CURRENT_YEAR = datetime.now().year
 
 
 @dataclass
